@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>About | North MS Sales Truck &amp; Fleet Body Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn about North MS Sales, a commercial-first truck and fleet body shop with over 26 years experience.">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/favicon-192x192.png">
+  <link rel="manifest" href="site.webmanifest">
+</head>
+<body>
+<div class="page">
+
+  <header class="site-header">
+    <div class="container">
+      <div class="nav">
+        <div class="nav-left">
+          <a href="index.html" class="logo-lockup">
+            <div class="logo-circle">
+              <img src="assets/logo/tribal-logo-circle.png" alt="North MS Sales LLC logo">
+            </div>
+            <div class="logo-text">
+              <div class="logo-text-main">North MS Sales LLC</div>
+              <div class="logo-text-sub">Body Shop</div>
+            </div>
+          </a>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="fleet-repair.html">Fleet Repair</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="about.html" class="active">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </div>
+    <div class="nav-divider"></div>
+    <div class="header-contact">
+      <div class="container header-contact-inner">
+        <a href="tel:16625391335" class="btn btn-outline header-call">Call Heath Gray (662) 539 1335</a>
+        <a href="tel:16625391336" class="btn btn-outline header-call">Call Walker Gray (662) 539 1336</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="main-section">
+      <div class="container">
+        <div class="page-title-wrap">
+          <div class="page-kicker">About Us</div>
+          <h1 class="page-title">North MS Sales Truck &amp; Fleet Body Shop</h1>
+          <p class="page-subtitle">
+            For more than two decades, we’ve focused on one thing: keeping commercial trucks and fleets looking sharp and ready to work.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <div class="card owner-card">
+            <img src="assets/gallery/owner-heath-walker.jpg" alt="Heath and Walker Gray at North MS Sales body shop">
+			  <div class="caption">Heath and Walker Gray – A father-son legacy of quality and service</div>
+          </div>
+          <div class="card">
+            <h3>Our Story</h3>
+            <p>
+              North MS Sales, LLC is more than a body shop... It’s a family tradition. The story began with James Gray, who built a reputation for quality work and passed his knowledge to his sons, Heath and Phillip. Together, they carried forward a standard of craftsmanship that customers came to rely on.
+            </p>
+            <p>
+              Today, Heath leads the business with the same values he learned from his father, and his son Walker now works beside him, becoming the third generation to step into the trade. Their family’s name is tied to every truck that leaves the shop, and that’s exactly why the work is done with pride, precision, and respect for the customer.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>What Makes Us Different</h3>
+            <ul>
+              <li>Commercial and fleet work is our first priority.</li>
+              <li>We understand unit numbers, downtime and dispatch schedules.</li>
+              <li>We communicate clearly about timelines and approvals.</li>
+              <li>We stand behind our work and our word.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Our Values</h3>
+            <ul>
+              <li><strong>Quality work</strong> we are proud to attach our name to.</li>
+              <li><strong>Straight talk</strong> and no surprise charges.</li>
+              <li><strong>Respect for your time</strong> and your drivers.</li>
+              <li><strong>Partnership mindset</strong> with fleet operators.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Service Area</h3>
+            <p>
+              We serve North Mississippi, the Memphis metro area and customers along the I-22 and I-55 corridors. If you are not sure whether you are in our area, just call and ask.
+            </p>
+            <p>
+              Shop Address: <br>
+              <strong>1234 Shop Road, Holly Springs, MS 38635</strong> (replace with the real address)
+            </p>
+          </div>
+        </div>
+
+        <div style="margin-top: 2.5rem;">
+          <a href="services.html" class="btn">View Our Services</a>
+          <a href="careers.html" class="btn btn-primary">Careers at North MS Sales</a>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; <span id="year"></span> North MS Sales. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy</a>
+        <a href="contact.html">Get a Quote</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var yearSpan = document.getElementById("year");
+    if (yearSpan) {
+      yearSpan.textContent = new Date().getFullYear();
+    }
+
+    var navToggle = document.querySelector(".nav-toggle");
+    var navLinks = document.querySelector(".nav-links");
+    if (navToggle && navLinks) {
+      navToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("open");
+      });
+    }
+
+    var galleryItems = document.querySelectorAll(".gallery-item img");
+    if (galleryItems.length) {
+      var overlay = document.querySelector(".lightbox-overlay");
+      var overlayImg = overlay ? overlay.querySelector(".lightbox-img") : null;
+      var closeBtn = overlay ? overlay.querySelector(".lightbox-close") : null;
+
+      function closeOverlay() {
+        if (overlay) overlay.classList.remove("open");
+      }
+
+      galleryItems.forEach(function (img) {
+        img.addEventListener("click", function () {
+          if (overlay && overlayImg) {
+            overlayImg.src = img.src;
+            overlay.classList.add("open");
+          }
+        });
+      });
+
+      if (closeBtn) closeBtn.addEventListener("click", closeOverlay);
+      if (overlay) {
+        overlay.addEventListener("click", function (e) {
+          if (e.target === overlay) closeOverlay();
+        });
+      }
+      document.addEventListener("keyup", function (e) {
+        if (e.key === "Escape") closeOverlay();
+      });
+    }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Careers | North MS Sales Truck &amp; Fleet Body Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Career opportunities at North MS Sales, a commercial-first truck and fleet body shop.">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/favicon-192x192.png">
+  <link rel="manifest" href="site.webmanifest">
+</head>
+<body>
+<div class="page">
+
+  <header class="site-header">
+    <div class="container">
+      <div class="nav">
+        <div class="nav-left">
+          <a href="index.html" class="logo-lockup">
+            <div class="logo-circle">
+              <img src="assets/logo/tribal-logo-circle.png" alt="North MS Sales LLC logo">
+            </div>
+            <div class="logo-text">
+              <div class="logo-text-main">North MS Sales LLC</div>
+              <div class="logo-text-sub">Body Shop</div>
+            </div>
+          </a>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="fleet-repair.html">Fleet Repair</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="about.html" class="active">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </div>
+    <div class="nav-divider"></div>
+    <div class="header-contact">
+      <div class="container header-contact-inner">
+        <a href="tel:16625391335" class="btn btn-outline header-call">Call Heath Gray (662) 539 1335</a>
+        <a href="tel:16625391336" class="btn btn-outline header-call">Call Walker Gray (662) 539 1336</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="main-section">
+      <div class="container">
+        <div class="page-title-wrap">
+          <div class="page-kicker">Careers</div>
+          <h1 class="page-title">Work With North MS Sales</h1>
+          <p class="page-subtitle">
+            We are always looking for quality people who take pride in their work and want to grow with a commercial-first shop.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <div class="card">
+            <h3>Why Work Here</h3>
+            <ul>
+              <li>Steady work year-round with commercial and fleet customers.</li>
+              <li>Competitive pay based on experience and performance.</li>
+              <li>Chance to work on a wide variety of trucks and equipment.</li>
+              <li>Locally owned shop with a straightforward, no-drama culture.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Who We Hire</h3>
+            <ul>
+              <li>Body technicians with commercial or automotive experience.</li>
+              <li>Painters and preppers who care about quality and finish.</li>
+              <li>Shop helpers and apprentices who want to learn the trade.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>How to Apply</h3>
+            <p>
+              To ask about current openings:
+            </p>
+            <ul>
+              <li>Call the shop at <strong>(662) 539-1335</strong> and ask for Heath Gray.</li>
+              <li>Email a short work history or resume to <strong>northmssalesllc@gmail.com</strong>.</li>
+              <li>Or stop by the shop during business hours.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; <span id="year"></span> North MS Sales. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy</a>
+        <a href="contact.html">Get a Quote</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var yearSpan = document.getElementById("year");
+    if (yearSpan) {
+      yearSpan.textContent = new Date().getFullYear();
+    }
+
+    var navToggle = document.querySelector(".nav-toggle");
+    var navLinks = document.querySelector(".nav-links");
+    if (navToggle && navLinks) {
+      navToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("open");
+      });
+    }
+
+    var galleryItems = document.querySelectorAll(".gallery-item img");
+    if (galleryItems.length) {
+      var overlay = document.querySelector(".lightbox-overlay");
+      var overlayImg = overlay ? overlay.querySelector(".lightbox-img") : null;
+      var closeBtn = overlay ? overlay.querySelector(".lightbox-close") : null;
+
+      function closeOverlay() {
+        if (overlay) overlay.classList.remove("open");
+      }
+
+      galleryItems.forEach(function (img) {
+        img.addEventListener("click", function () {
+          if (overlay && overlayImg) {
+            overlayImg.src = img.src;
+            overlay.classList.add("open");
+          }
+        });
+      });
+
+      if (closeBtn) closeBtn.addEventListener("click", closeOverlay);
+      if (overlay) {
+        overlay.addEventListener("click", function (e) {
+          if (e.target === overlay) closeOverlay();
+        });
+      }
+      document.addEventListener("keyup", function (e) {
+        if (e.key === "Escape") closeOverlay();
+      });
+    }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Privacy Policy | North MS Sales Truck &amp; Fleet Body Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Basic privacy policy for the North MS Sales website.">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/favicon-192x192.png">
+  <link rel="manifest" href="site.webmanifest">
+</head>
+<body>
+<div class="page">
+
+  <header class="site-header">
+    <div class="container">
+      <div class="nav">
+        <div class="nav-left">
+          <a href="index.html" class="logo-lockup">
+            <div class="logo-circle">
+              <img src="assets/logo/tribal-logo-circle.png" alt="North MS Sales LLC logo">
+            </div>
+            <div class="logo-text">
+              <div class="logo-text-main">North MS Sales LLC</div>
+              <div class="logo-text-sub">Body Shop</div>
+            </div>
+          </a>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="fleet-repair.html">Fleet Repair</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="about.html">About</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+      </div>
+    </div>
+    <div class="nav-divider"></div>
+    <div class="header-contact">
+      <div class="container header-contact-inner">
+        <a href="tel:16625391335" class="btn btn-outline header-call">Call Heath Gray (662) 539 1335</a>
+        <a href="tel:16625391336" class="btn btn-outline header-call">Call Walker Gray (662) 539 1336</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="main-section">
+      <div class="container">
+        <div class="page-title-wrap">
+          <div class="page-kicker">Privacy</div>
+          <h1 class="page-title">Privacy Policy</h1>
+          <p class="page-subtitle">
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Information We Collect</h3>
+          <p>When you contact North MS Sales through this website, we may collect basic information such as your name, phone number, email address, company name and details about your vehicles or repairs.</p>
+        </div>
+
+        <div class="card" style="margin-top:1rem;">
+          <h3>How We Use Your Information</h3>
+          <ul>
+            <li>To respond to your estimate or service requests.</li>
+            <li>To schedule and manage repair work.</li>
+            <li>To communicate about your account or fleet program.</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:1rem;">
+          <h3>Sharing Your Information</h3>
+          <p>
+            We do not sell your information. We may share limited information with insurance companies, fleet managers or vendors when needed to complete repairs or manage your account.
+          </p>
+        </div>
+
+        <div class="card" style="margin-top:1rem;">
+          <h3>Website &amp; Forms</h3>
+          <p>
+            If you submit a form on this website, your information may be stored by our website provider or sent to us by email. Do not submit highly sensitive information through the website.
+          </p>
+        </div>
+
+        <div class="card" style="margin-top:1rem;">
+          <h3>Contact Us</h3>
+          <p>
+            If you have questions about this policy or how we handle your information, contact us.
+          </p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; <span id="year"></span> North MS Sales. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy</a>
+        <a href="contact.html">Get a Quote</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var yearSpan = document.getElementById("year");
+    if (yearSpan) {
+      yearSpan.textContent = new Date().getFullYear();
+    }
+
+    var navToggle = document.querySelector(".nav-toggle");
+    var navLinks = document.querySelector(".nav-links");
+    if (navToggle && navLinks) {
+      navToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("open");
+      });
+    }
+
+    var galleryItems = document.querySelectorAll(".gallery-item img");
+    if (galleryItems.length) {
+      var overlay = document.querySelector(".lightbox-overlay");
+      var overlayImg = overlay ? overlay.querySelector(".lightbox-img") : null;
+      var closeBtn = overlay ? overlay.querySelector(".lightbox-close") : null;
+
+      function closeOverlay() {
+        if (overlay) overlay.classList.remove("open");
+      }
+
+      galleryItems.forEach(function (img) {
+        img.addEventListener("click", function () {
+          if (overlay && overlayImg) {
+            overlayImg.src = img.src;
+            overlay.classList.add("open");
+          }
+        });
+      });
+
+      if (closeBtn) closeBtn.addEventListener("click", closeOverlay);
+      if (overlay) {
+        overlay.addEventListener("click", function (e) {
+          if (e.target === overlay) closeOverlay();
+        });
+      }
+      document.addEventListener("keyup", function (e) {
+        if (e.key === "Escape") closeOverlay();
+      });
+    }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Services | North MS Sales Truck &amp; Fleet Body Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Commercial truck and fleet body repair services: semis, box trucks, service trucks, vans and pickups.">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/favicon-192x192.png">
+  <link rel="manifest" href="site.webmanifest">
+</head>
+<body>
+<div class="page">
+
+  <header class="site-header">
+    <div class="container">
+      <div class="nav">
+        <div class="nav-left">
+          <a href="index.html" class="logo-lockup">
+            <div class="logo-circle">
+              <img src="assets/logo/tribal-logo-circle.png" alt="North MS Sales LLC logo">
+            </div>
+            <div class="logo-text">
+              <div class="logo-text-main">North MS Sales LLC</div>
+              <div class="logo-text-sub">Body Shop</div>
+            </div>
+          </a>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="services.html" class="active">Services</a>
+          <a href="fleet-repair.html">Fleet Repair</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </div>
+    <div class="nav-divider"></div>
+    <div class="header-contact">
+      <div class="container header-contact-inner">
+        <a href="tel:16625391335" class="btn btn-outline header-call">Call Heath Gray (662) 539 1335</a>
+        <a href="tel:16625391336" class="btn btn-outline header-call">Call Walker Gray (662) 539 1336</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="main-section">
+      <div class="container">
+        <div class="page-title-wrap">
+          <div class="page-kicker">Services</div>
+          <h1 class="page-title">Commercial Truck &amp; Fleet Body Services</h1>
+          <p class="page-subtitle">
+            We focus on commercial and fleet work. Below are our core services. If you do not see what you need, call us and ask.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <div class="card">
+            <h3>Semi &amp; Heavy Truck Body Repair</h3>
+            <p>From light scrapes to major collision, we repair tractors and heavy trucks that keep your freight moving.</p>
+            <ul>
+              <li>Cab and sleeper repair</li>
+              <li>Hoods, fenders and bumpers</li>
+              <li>Steps, mirrors and brackets</li>
+              <li>Tank area and side skirt repair</li>
+              <li>Full refinishing and color matching</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Box Truck &amp; Dry Van Repair</h3>
+            <p>Delivery and rental units see constant damage. We restore them so they look professional and protect your cargo.</p>
+            <ul>
+              <li>Side panel replacement and straightening</li>
+              <li>Roof, rail and corner cap repair</li>
+              <li>Roll-up and swing door repair</li>
+              <li>Rear frame, bumper and ICC bar repair</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>High Quality Paint &amp; Refinishing</h3>
+            <p>High‑quality paint and refinishing for commercial trucks, box trucks, pickups and automotive vehicles.</p>
+            <ul>
+              <li>Full paint and refinishing</li>
+              <li>Automotive & commercial color matching</li>
+              <li>Panel and section repainting</li>
+              <li>Clearcoat restoration and correction</li>
+              <li>Custom paint and body fabrication</li>
+			  
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Fleet Repair</h3>
+            <p>Standardized repairs and pricing for companies with multiple units, including rental and last mile fleets.</p>
+            <ul>
+              <li>Menu pricing for common repairs</li>
+              <li>Photo estimates for faster approvals</li>
+              <li>Priority scheduling for fleet accounts</li>
+              <li>Centralized billing and reporting</li>
+            </ul>
+         
+          </div>
+
+          <div class="card">
+            <h3>Light Automotive &amp; Pickups</h3>
+            <p>We are commercial first, but we also repair pickup trucks and select automotive jobs, especially for business owners and fleet customers.</p>
+            <ul>
+              <li>Pickup bed and cab repair</li>
+              <li>Small collision and cosmetic repairs</li>
+              <li>Paint and blending</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Insurance &amp; Claims Assistance</h3>
+            <p>We work with insurance companies and fleet managers to help move your claim along and get the unit back in service.</p>
+            <ul>
+              <li>Damage photos and documentation</li>
+              <li>Clear, itemized estimates</li>
+              <li>Communication with adjusters and fleet contacts</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="margin-top: 2.5rem;">
+          <a href="contact.html" class="btn btn-primary">Schedule Service or Get an Estimate</a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; <span id="year"></span> North MS Sales. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy</a>
+        <a href="contact.html">Get a Quote</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var yearSpan = document.getElementById("year");
+    if (yearSpan) {
+      yearSpan.textContent = new Date().getFullYear();
+    }
+
+    var navToggle = document.querySelector(".nav-toggle");
+    var navLinks = document.querySelector(".nav-links");
+    if (navToggle && navLinks) {
+      navToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("open");
+      });
+    }
+
+    var galleryItems = document.querySelectorAll(".gallery-item img");
+    if (galleryItems.length) {
+      var overlay = document.querySelector(".lightbox-overlay");
+      var overlayImg = overlay ? overlay.querySelector(".lightbox-img") : null;
+      var closeBtn = overlay ? overlay.querySelector(".lightbox-close") : null;
+
+      function closeOverlay() {
+        if (overlay) overlay.classList.remove("open");
+      }
+
+      galleryItems.forEach(function (img) {
+        img.addEventListener("click", function () {
+          if (overlay && overlayImg) {
+            overlayImg.src = img.src;
+            overlay.classList.add("open");
+          }
+        });
+      });
+
+      if (closeBtn) closeBtn.addEventListener("click", closeOverlay);
+      if (overlay) {
+        overlay.addEventListener("click", function (e) {
+          if (e.target === overlay) closeOverlay();
+        });
+      }
+      document.addEventListener("keyup", function (e) {
+        if (e.key === "Escape") closeOverlay();
+      });
+    }
+  });
+</script>
+</body>
+</html>
